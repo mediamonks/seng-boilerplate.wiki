@@ -15,7 +15,11 @@ Sinon is not in our boilerplate by default but we will often include it for dete
  workaround: use the sinon 2.0.0 prerelease
 
 ## Bugs / unexpected behavior (no workaround yet)
-### (nothing here yet)
+## karma-remap-istanbul
+ -  karma-remap-istanbul (for source mapping in our test coverage report) fails on the first run with the following message:  
+ `WARN [reporter.remap-istanbul]: Could not find any specified files, exiting without doing anything.`  
+ When the output files are already there the error will disappear on the second run.  
+ See: https://github.com/marcules/karma-remap-istanbul/issues/3
 
 ## Other tips/tricks
 ### (nothing here yet)
