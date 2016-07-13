@@ -2,7 +2,7 @@
 
 ## Bugs / unexpected behavior (with workaround)
 ### phantomjs-prebuilt
- - PhantomJS (which runs our unit tests) has very poor support for ES5 modules. For example, `Array.find()` will fail.  
+ - PhantomJS (which runs our unit tests) has very poor support for ES5. For example, `Array.find()` will fail.  
  workaround: include a polyfill in your `test/index.ts` entry file.
 
 ### typescript
