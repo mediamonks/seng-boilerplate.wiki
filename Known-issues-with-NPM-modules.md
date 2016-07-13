@@ -6,6 +6,7 @@
 ### typescript
  - Libraries that use the `export = ` syntax for exporting don't work in Typescript  
  workaround: add `"allowSyntheticDefaultImports": true` to your tsconfig.json and import your libary using the syntax `import * as name from 'some-npm-module'`
+ - The `awesome-typescript-loader` used in webpack builds and tests cannot correctly handle the `const enum` inlining, so the `"preserveConstEnums"` should be set to `true`. We want to have them preserved anyways so consumers of the modules can import and use those enums.
 
 ### sinon
 Sinon is not in our boilerplate by default but we will often include it for detecting function calls in unit tests.
