@@ -11,7 +11,7 @@
 
 ### sinon
 Sinon is not in our boilerplate by default but we will often include it for detecting function calls in unit tests.
- - Sinon does not work well with webpack
+ - Sinon does not work well with webpack  
  workaround: use the sinon 2.0.0 prerelease
 
 ## Bugs / unexpected behavior (no workaround yet)
