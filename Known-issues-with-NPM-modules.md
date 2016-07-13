@@ -1,4 +1,4 @@
-# Known issues with 3rd party NPM dependencies
+# Known issues with NPM dependencies
 
 ## Bugs / unexpected behavior (with workaround)
 ### phantomjs-prebuilt
