@@ -24,6 +24,7 @@ Sinon is not in our boilerplate by default but we will often include it for dete
 ### Typings
 Typings have different sources for definitions. 
 By default it fetches them from its own npm registry: https://github.com/typings/registry/tree/master/npm. 
+
 You could change source: `typings install dt~[definition-name]` 
 In this case Typings will fetch the latest definition file numbered version from defenetely typed. Sometimes defenetely typed is not consistent with version numbers, keeping the lastest version without any version number at all like lodash.d.ts instead of lodash-4.0.0.d.ts. In these cases, if you want to load the latest updated definition file you need to specify a version number 0.0.0 like:
 `typings install dt~[definition-name]@0.0.0` (for eg: `typings install dt~lodash@0.0.0`) 
