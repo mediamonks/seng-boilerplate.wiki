@@ -27,7 +27,7 @@ By default it fetches them from its own npm registry: https://github.com/typings
 
 You could change source: `typings install dt~[definition-name]`
 
-In this case Typings will fetch the latest definition file numbered version from DefinitelyTyped. Sometimes DefinitelyTyped is not consistent with version numbers, keeping the lastest version without any version number at all like lodash.d.ts instead of lodash-4.0.0.d.ts. 
+In this case Typings will fetch the latest definition file numbered version from DefinitelyTyped. Sometimes DefinitelyTyped is not consistent with version numbers, keeping the lastest version without any version number at all like `lodash.d.ts` instead of `lodash-4.0.0.d.ts`. 
 
 In these cases, if you want to load the latest updated definition file you need to specify a version number 0.0.0 like:
 
