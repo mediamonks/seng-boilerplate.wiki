@@ -8,6 +8,9 @@
  workaround: add `"allowSyntheticDefaultImports": true` to your tsconfig.json and import your libary using the syntax `import * as name from 'some-npm-module'`
  - The `awesome-typescript-loader` used in webpack builds and tests cannot correctly handle the `const enum` inlining, so the `"preserveConstEnums"` should be set to `true`. We want to have them preserved anyways so consumers of the modules can import and use those enums.
 
+### Lodash
+ - If you're using typescript, don't use the [per-module packages](https://www.npmjs.com/browse/keyword/lodash-modularized), as they don't have proper typings available. Instead use the full lodash npm module and import using `import ... from 'lodash/module'` syntax. For typings see the tricks section below.
+
 ### sinon
 Sinon is not in our boilerplate by default but we will often include it for detecting function calls in unit tests.
  - Sinon does not work well with webpack  
