@@ -35,3 +35,6 @@ In this case Typings will fetch the latest definition file numbered version from
 In these cases, if you want to load the latest updated definition file you need to specify a version number 0.0.0 like:
 
 `typings install dt~[definition-name]@0.0.0` (e.g: `typings install dt~lodash@0.0.0`) 
+
+### Debugging unit tests in Webstorm
+Sometimes unit tests can be difficult to debug when an error occurs, because source maps for errors do [not work yet](https://github.com/mediamonks/seng-boilerplate/issues/15). To debug the output JS, you can add karma as a run configuration in webstorm and run that configuration in debug mode. Make sure to turn on the breakpoint for all uncaught exceptions.  
