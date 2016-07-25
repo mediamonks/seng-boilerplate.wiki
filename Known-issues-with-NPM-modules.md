@@ -1,7 +1,4 @@
 ## Bugs / unexpected behavior (with workaround)
-### phantomjs-prebuilt
- - PhantomJS (which runs our unit tests) has very poor support for ES5. For example, `Array.find()` will fail.  
- workaround: include a polyfill in your `test/index.ts` entry file.
 
 ### typescript
  - Libraries that use the `export = ` syntax for exporting don't work in Typescript  
