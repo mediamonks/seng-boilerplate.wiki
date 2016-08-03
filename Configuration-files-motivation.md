@@ -1,5 +1,8 @@
 On this page you can find a detailed explanation for the motivation behind each configuration file.
 
+# Travis
+See [[Travis]] for more information
+
 # Typescript
 ## tsconfig.json
 The boilerplate contains 3 variations for the [typescript tsconfig.json file](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html).
